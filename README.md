@@ -5,7 +5,10 @@ Aplikasi web yang mengklasifikasikan tingkat kematangan pisang dari satu foto ke
 Model: **MobileNetV2 (ImageNet) fine-tuning**, hasil Experiment 6B pada dataset
 [Banana Ripeness Classification Dataset](https://www.kaggle.com/datasets/shahriar26s/banana-ripeness-classification-dataset).
 
-> Video demo: `demo/banana_ripeness_demo.mp4` (YouTube: _isi tautan setelah diunggah_)
+> Video demo: [YouTube](https://www.youtube.com/watch?v=g9lbzMfguYc) atau
+> [`demo/banana_ripeness_demo.mp4`](demo/banana_ripeness_demo.mp4).
+
+[![Tonton video demo di YouTube](https://img.youtube.com/vi/g9lbzMfguYc/0.jpg)](https://www.youtube.com/watch?v=g9lbzMfguYc)
 
 ## Hasil model (dataset uji 562 citra)
 
